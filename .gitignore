@@ -1,0 +1,18 @@
+# Classes compiladas (gere com: javac -encoding UTF-8 -d bin src/*.java)
+bin/
+*.class
+*.jar
+
+# Dados locais dos jogadores (usuários, senhas e estatísticas)
+dados/
+usuarios.txt
+*.dat
+
+# Enunciado da disciplina
+*.pdf
+
+# IDEs e sistema
+.vscode/
+.idea/
+*.iml
+.DS_Store
